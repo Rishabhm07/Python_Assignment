@@ -3,7 +3,7 @@ from dotenv import load_dotenv
 import json
 import os
 import pymongo
-#to load environment variables from a .env file into the application, allowing you to access them using os.getenv() throughout your code.   
+#to load environment variables from a .env file into the application.
 load_dotenv()
 
 MONGO_URL = os.getenv('MONGO_URL')
