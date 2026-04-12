@@ -42,6 +42,10 @@ def get_data():
     response = requests.get(BACKEND_URL + '/view')
     return response.json()
 
+@app.route('/todo')
+def todo():
+    return render_template('todo.html')
+
 
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=8000, debug=True)
