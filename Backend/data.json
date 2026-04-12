@@ -1,7 +1,7 @@
 [
     {
         "name": "Rahul",
-        "grade": "A"
+        "grade": "D"
     },
     {
         "name": "Priya",
@@ -10,5 +10,9 @@
     {
         "name": "Aman",
         "grade": "C"
+    },
+    {
+        "name": "Aman",
+        "grade": "A"
     } 
 ]
