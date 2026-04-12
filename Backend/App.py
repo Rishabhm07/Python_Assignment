@@ -39,6 +39,22 @@ def view():
 
     return jsonify({'data': data})
 
+@app.route('/submittodoitem', methods=['POST'])
+def submit_todo():
+    data = request.get_json()
+
+    item_name = data.get('itemName')
+    item_desc = data.get('itemDescription')
+
+    todo = {
+        "itemName": item_name,
+        "itemDescription": item_desc
+    }
+
+    collection.insert_one(todo)
+
+    return {"message": "To-Do item saved successfully"}
+
 
 if __name__ == '__main__':
     app.run(host='localhost', port=9000, debug=True)
